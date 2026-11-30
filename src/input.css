@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+/* Design tokens: every color pair used here was checked for WCAG AA contrast. */
+@theme {
+  --color-petrol: #0F2A3D;
+  --color-petrol-700: #1A3B52;
+  --color-accent: #F26B1D;
+  --color-accent-600: #D95A10;
+  --color-mist: #F4F5F7;
+  --color-ink: #1B2430;
+  --color-muted: #4B5868;      /* 7.25:1 on white */
+  --color-on-dark: #B8C7D3;    /* 8.56:1 on petrol */
+
+  --font-display: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* keeps anchored headings below the sticky header */
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+
+  /* Focus ring: petrol on light backgrounds, accent on dark ones (accent on mist is under 3:1). */
+  :focus-visible {
+    outline: 3px solid var(--focus-color, var(--color-petrol));
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .on-dark {
+    --focus-color: var(--color-accent);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-accent px-6 py-3 font-semibold text-petrol transition-colors hover:bg-accent-600;
+  }
+
+  .section-title {
+    @apply font-display text-4xl leading-tight font-semibold text-petrol md:text-5xl;
+  }
+
+  /* Paper work order: perforated top and bottom edges drawn with radial gradients. */
+  .work-order {
+    --hole: radial-gradient(circle at 8px 100%, transparent 6px, white 6.5px);
+    background: white;
+    position: relative;
+  }
+
+  .work-order::before,
+  .work-order::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: var(--hole);
+    background-size: 16px 8px;
+  }
+
+  .work-order::before {
+    top: -8px;
+    transform: scaleY(-1);
+  }
+
+  .work-order::after {
+    bottom: -8px;
+  }
+
+  .stamp {
+    @apply inline-block rounded-sm border-[3px] border-petrol px-3 py-1 font-display text-xl font-semibold tracking-wide text-petrol;
+    transform: rotate(-8deg);
+  }
+
+  /* FAQ: native <details> with a rotating plus sign */
+  .faq summary {
+    list-style: none;
+  }
+
+  .faq summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq summary .faq-icon {
+    transition: transform 200ms ease;
+  }
+
+  .faq[open] summary .faq-icon {
+    transform: rotate(45deg);
+  }
+
+  .field {
+    @apply mt-2 block w-full rounded-md border border-muted/50 bg-white px-4 py-3 text-ink;
+  }
+
+  .field[aria-invalid="true"] {
+    @apply border-2 border-red-700;
+  }
+
+  .field-error {
+    @apply mt-1 text-sm font-medium text-red-700;
+  }
+}

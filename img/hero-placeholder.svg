@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <!-- Temporary placeholder: replace with a licensed WebP photo of a workshop (< 150 KB) -->
+  <rect width="1200" height="900" fill="#1A3B52"/>
+  <g fill="none" stroke="#B8C7D3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".55">
+    <path d="M520 520 L680 360 M690 300 a60 60 0 1 0 -40 100 l-20 20 m80 -140 a60 60 0 0 1 20 80"/>
+    <circle cx="600" cy="450" r="190"/>
+  </g>
+  <text x="600" y="740" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" fill="#B8C7D3">Foto del taller (reemplazar por WebP)</text>
+</svg>

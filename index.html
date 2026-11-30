@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taller Norte Motor | Mecánica general en zona norte</title>
+  <meta name="description" content="Taller mecánico en Vicente López: service, frenos, tren delantero, diagnóstico con escáner y aire acondicionado. Presupuesto antes de empezar y garantía por escrito.">
+  <link rel="canonical" href="https://taller-norte-motor.netlify.app/">
+  <meta name="theme-color" content="#0F2A3D">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Taller Norte Motor | Mecánica general en zona norte">
+  <meta property="og:description" content="Presupuesto antes de empezar, garantía por escrito y turnos sin demora. Pedí tu turno por WhatsApp.">
+  <meta property="og:url" content="https://taller-norte-motor.netlify.app/">
+  <meta property="og:image" content="https://taller-norte-motor.netlify.app/img/og-image.jpg">
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: preconnect + display=swap so text renders before the font arrives -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600&family=Inter:wght@400;500;600&display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Taller Norte Motor",
+    "description": "Taller mecánico de demostración (proyecto de portfolio).",
+    "url": "https://taller-norte-motor.netlify.app/",
+    "telephone": "+54 11 0000-0000",
+    "image": "https://taller-norte-motor.netlify.app/img/og-image.jpg",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Ejemplo 1234",
+      "addressLocality": "Vicente López",
+      "addressRegion": "Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -34.527, "longitude": -58.475 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "13:00" }
+    ]
+  }
+  </script>
+
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2">Saltar al contenido</a>
+
+  <!-- Header -->
+  <header class="on-dark sticky top-0 z-40 bg-petrol text-white">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-8">
+      <a href="#" class="font-display text-2xl font-semibold tracking-wide">Norte Motor</a>
+
+      <nav aria-label="Principal" class="hidden md:block">
+        <ul class="flex items-center gap-6 text-sm font-medium text-on-dark">
+          <li><a class="hover:text-white" href="#servicios">Servicios</a></li>
+          <li><a class="hover:text-white" href="#como-trabajamos">Cómo trabajamos</a></li>
+          <li><a class="hover:text-white" href="#preguntas">Preguntas</a></li>
+          <li><a class="hover:text-white" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a class="btn-primary hidden px-4 py-2 text-sm sm:inline-flex" href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20turno%20para%20mi%20auto.">Pedir turno</a>
+        <button type="button" class="rounded-md p-2 md:hidden" aria-expanded="false" aria-controls="mobile-menu" data-menu-button>
+          <span class="sr-only">Abrir menú</span>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" aria-label="Principal en celular" class="border-t border-white/10 md:hidden" hidden>
+      <ul class="flex flex-col px-4 py-2 text-base font-medium">
+        <li><a class="block py-3" href="#servicios">Servicios</a></li>
+        <li><a class="block py-3" href="#como-trabajamos">Cómo trabajamos</a></li>
+        <li><a class="block py-3" href="#preguntas">Preguntas</a></li>
+        <li><a class="block py-3" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- 1. Hero -->
+    <section class="on-dark bg-petrol text-white" aria-labelledby="hero-title">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-10 pb-16 md:grid-cols-12 md:px-8 md:pt-16 md:pb-24">
+        <div class="md:col-span-6">
+          <h1 id="hero-title" class="font-display text-5xl leading-[0.95] font-semibold md:text-6xl lg:text-7xl">
+            Tu auto en manos de mecánicos de confianza
+          </h1>
+          <p class="mt-6 max-w-[48ch] text-lg text-on-dark">
+            Te pasamos el presupuesto antes de tocar nada y te damos garantía por escrito de cada trabajo. Turnos en la semana, en Vicente López.
+          </p>
+          <div class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
+            <a class="btn-primary text-lg" href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20turno%20para%20mi%20auto.">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+              Pedir turno por WhatsApp
+            </a>
+            <a class="font-medium text-white underline underline-offset-4 hover:text-on-dark" href="#contacto">Prefiero dejar mis datos</a>
+          </div>
+          <p class="mt-8 text-sm text-on-dark">Lunes a viernes de 8 a 18 h y sábados de 8 a 13 h</p>
+        </div>
+
+        <div class="md:col-span-6">
+          <img class="aspect-[4/3] w-full rounded-lg object-cover" src="img/hero-placeholder.svg" width="1200" height="900" fetchpriority="high"
+               alt="Mecánico revisando el tren delantero de un auto elevado en el taller">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Services -->
+    <section id="servicios" class="py-16 md:py-24" aria-labelledby="servicios-title">
+      <div class="mx-auto max-w-6xl px-4 md:px-8">
+        <h2 id="servicios-title" class="section-title max-w-[20ch]">Lo que hacemos en el taller</h2>
+        <p class="mt-4 max-w-[60ch] text-lg text-muted">Trabajamos con autos nafteros y diésel de todas las marcas. Si no sabés qué tiene tu auto, empezamos por el diagnóstico.</p>
+
+        <ul class="mt-12 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="border-t-2 border-petrol pt-6">
+            <svg class="text-petrol" aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M12 3c-3 4.5-6 7.6-6 11a6 6 0 0 0 12 0c0-3.4-3-6.5-6-11z"/></svg>
+            <h3 class="mt-4 font-display text-2xl font-semibold text-petrol">Service completo</h3>
+            <p class="mt-2 text-muted">Cambio de aceite y filtros, revisión de niveles, correas y luces según el kilometraje de tu auto.</p>
+          </li>
+          <li class="border-t-2 border-petrol pt-6">
+            <svg class="text-petrol" aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+            <h3 class="mt-4 font-display text-2xl font-semibold text-petrol">Frenos</h3>
+            <p class="mt-2 text-muted">Pastillas, discos, cintas y líquido de frenos. Medimos el desgaste y te mostramos las piezas que cambiamos.</p>
+          </li>
+          <li class="border-t-2 border-petrol pt-6">
+            <svg class="text-petrol" aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 14v7M10 12H3M14 12h7"/></svg>
+            <h3 class="mt-4 font-display text-2xl font-semibold text-petrol">Suspensión y dirección</h3>
+            <p class="mt-2 text-muted">Amortiguadores, bujes, rótulas y extremos. Ideal si el auto tira para un lado o hace ruido en los pozos.</p>
+          </li>
+          <li class="border-t-2 border-petrol pt-6">
+            <svg class="text-petrol" aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M6 11h3l2-3 2 6 2-3h3M9 21h6"/></svg>
+            <h3 class="mt-4 font-display text-2xl font-semibold text-petrol">Diagnóstico con escáner</h3>
+            <p class="mt-2 text-muted">Leemos los códigos de falla de la computadora del auto y te explicamos qué significa cada uno.</p>
+          </li>
+          <li class="border-t-2 border-petrol pt-6">
+            <svg class="text-petrol" aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg>
+            <h3 class="mt-4 font-display text-2xl font-semibold text-petrol">Alineación y balanceo</h3>
+            <p class="mt-2 text-muted">Con equipo computarizado. Cuidás las cubiertas y el auto deja de vibrar en la ruta.</p>
+          </li>
+          <li class="border-t-2 border-petrol pt-6">
+            <svg class="text-petrol" aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/></svg>
+            <h3 class="mt-4 font-display text-2xl font-semibold text-petrol">Aire acondicionado</h3>
+            <p class="mt-2 text-muted">Carga de gas, detección de pérdidas y limpieza del circuito para que enfríe como el primer día.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Why us -->
+    <section class="bg-mist py-16 md:py-24" aria-labelledby="por-que-title">
+      <div class="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-12 md:px-8">
+        <h2 id="por-que-title" class="section-title md:col-span-4">Sin sorpresas cuando venís a buscar el auto</h2>
+        <dl class="grid gap-8 sm:grid-cols-2 md:col-span-8">
+          <div>
+            <dt class="font-display text-2xl font-semibold text-petrol">Presupuesto antes de empezar</dt>
+            <dd class="mt-2 text-muted">No arrancamos ningún trabajo sin que apruebes el precio. Si aparece algo más, te consultamos primero.</dd>
+          </div>
+          <div>
+            <dt class="font-display text-2xl font-semibold text-petrol">Garantía por escrito</dt>
+            <dd class="mt-2 text-muted">Cada trabajo sale con una garantía firmada que dice qué cubre y por cuánto tiempo.</dd>
+          </div>
+          <div>
+            <dt class="font-display text-2xl font-semibold text-petrol">Repuestos con factura</dt>
+            <dd class="mt-2 text-muted">Usamos repuestos originales o de primera marca, y te entregamos la factura de cada uno.</dd>
+          </div>
+          <div>
+            <dt class="font-display text-2xl font-semibold text-petrol">Turnos sin demora</dt>
+            <dd class="mt-2 text-muted">Te damos turno dentro de la semana y te avisamos por WhatsApp cuando el auto está listo.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 4. How we work: styled as a paper work order -->
+    <section id="como-trabajamos" class="on-dark bg-petrol py-16 text-white md:py-24" aria-labelledby="proceso-title">
+      <div class="mx-auto max-w-6xl px-4 md:px-8">
+        <h2 id="proceso-title" class="font-display text-4xl leading-tight font-semibold md:text-5xl">Cómo trabajamos</h2>
+        <p class="mt-4 max-w-[56ch] text-lg text-on-dark">Cada auto que entra tiene su orden de trabajo. Así se ve la tuya desde que pedís el turno hasta que te lo llevás.</p>
+
+        <div class="work-order mx-auto mt-14 max-w-3xl px-6 py-10 text-ink shadow-2xl md:px-12" style="--focus-color: var(--color-petrol)">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 border-b-2 border-petrol pb-4">
+            <p class="font-display text-2xl font-semibold text-petrol">Orden de trabajo</p>
+            <p class="text-sm text-muted">N.º 0001 (ejemplo)</p>
+          </div>
+
+          <ol class="divide-y divide-dashed divide-muted/40">
+            <li class="grid grid-cols-[3rem_1fr] gap-4 py-6">
+              <span aria-hidden="true" class="font-display text-4xl font-semibold text-petrol">1</span>
+              <div>
+                <h3 class="font-display text-2xl font-semibold text-petrol">Turno</h3>
+                <p class="mt-1 text-muted">Nos escribís por WhatsApp o dejás tus datos. Te confirmamos día y horario en el día.</p>
+              </div>
+            </li>
+            <li class="grid grid-cols-[3rem_1fr] gap-4 py-6">
+              <span aria-hidden="true" class="font-display text-4xl font-semibold text-petrol">2</span>
+              <div>
+                <h3 class="font-display text-2xl font-semibold text-petrol">Diagnóstico</h3>
+                <p class="mt-1 text-muted">Revisamos el auto y anotamos qué encontramos, con fotos si hace falta.</p>
+              </div>
+            </li>
+            <li class="relative grid grid-cols-[3rem_1fr] gap-4 py-6">
+              <span aria-hidden="true" class="font-display text-4xl font-semibold text-petrol">3</span>
+              <div class="pr-24 sm:pr-32">
+                <h3 class="font-display text-2xl font-semibold text-petrol">Presupuesto aprobado</h3>
+                <p class="mt-1 text-muted">Te mandamos el precio cerrado. Recién cuando lo aprobás, empezamos.</p>
+              </div>
+              <span class="stamp absolute top-1/2 right-0 -translate-y-1/2" aria-hidden="true">Aprobado</span>
+            </li>
+            <li class="grid grid-cols-[3rem_1fr] gap-4 py-6">
+              <span aria-hidden="true" class="font-display text-4xl font-semibold text-petrol">4</span>
+              <div>
+                <h3 class="font-display text-2xl font-semibold text-petrol">Entrega</h3>
+                <p class="mt-1 text-muted">Te avisamos cuando está listo, te explicamos lo que hicimos y te llevás la garantía firmada.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Reviews -->
+    <section class="py-16 md:py-24" aria-labelledby="resenas-title">
+      <div class="mx-auto max-w-6xl px-4 md:px-8">
+        <h2 id="resenas-title" class="section-title">Lo que dicen nuestros clientes</h2>
+        <p class="mt-4 text-muted">Estas reseñas son de ejemplo: este taller es un proyecto de demostración.</p>
+
+        <ul class="mt-12 grid gap-10 md:grid-cols-3">
+          <li>
+            <figure>
+              <blockquote class="text-lg leading-relaxed">“Me pasaron el presupuesto por WhatsApp con fotos de las pastillas gastadas. Pagué lo que me dijeron, ni un peso más.”</blockquote>
+              <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-ink">Mariana G.</span>, Peugeot 208</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <blockquote class="text-lg leading-relaxed">“El auto tiraba para la derecha desde hacía meses. Alineación, un buje y listo en una mañana.”</blockquote>
+              <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-ink">Diego R.</span>, Volkswagen Gol Trend</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <blockquote class="text-lg leading-relaxed">“Lo llevo para el service desde hace dos años. Me avisan cuando está listo y siempre me explican qué hicieron.”</blockquote>
+              <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-ink">Laura P.</span>, Toyota Etios</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. FAQ: native <details> is keyboard and screen-reader accessible without JavaScript -->
+    <section id="preguntas" class="bg-mist py-16 md:py-24" aria-labelledby="faq-title">
+      <div class="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-12 md:px-8">
+        <h2 id="faq-title" class="section-title md:col-span-4">Preguntas frecuentes</h2>
+        <div class="divide-y divide-muted/30 border-y border-muted/30 md:col-span-8">
+          <details class="faq group">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 py-5 text-lg font-medium text-petrol">
+              ¿Cuánto tarda un service?
+              <span class="faq-icon text-2xl leading-none" aria-hidden="true">+</span>
+            </summary>
+            <p class="pb-5 text-muted">Entre dos y tres horas. Si lo traés a la mañana, lo retirás en el día.</p>
+          </details>
+          <details class="faq group">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 py-5 text-lg font-medium text-petrol">
+              ¿El presupuesto tiene costo?
+              <span class="faq-icon text-2xl leading-none" aria-hidden="true">+</span>
+            </summary>
+            <p class="pb-5 text-muted">No. El diagnóstico con escáner sí se cobra, pero se descuenta si hacés el trabajo con nosotros.</p>
+          </details>
+          <details class="faq group">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 py-5 text-lg font-medium text-petrol">
+              ¿Puedo llevar mis propios repuestos?
+              <span class="faq-icon text-2xl leading-none" aria-hidden="true">+</span>
+            </summary>
+            <p class="pb-5 text-muted">Sí, pero en ese caso la garantía cubre solo la mano de obra, no la pieza.</p>
+          </details>
+          <details class="faq group">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 py-5 text-lg font-medium text-petrol">
+              ¿Qué medios de pago aceptan?
+              <span class="faq-icon text-2xl leading-none" aria-hidden="true">+</span>
+            </summary>
+            <p class="pb-5 text-muted">Efectivo, transferencia, tarjeta de débito y crédito en hasta 3 cuotas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact -->
+    <section id="contacto" class="py-16 md:py-24" aria-labelledby="contacto-title">
+      <div class="mx-auto grid max-w-6xl gap-12 px-4 md:grid-cols-12 md:px-8">
+        <div class="md:col-span-7">
+          <h2 id="contacto-title" class="section-title">Pedí tu turno</h2>
+          <p class="mt-4 max-w-[52ch] text-lg text-muted">Dejanos tus datos y te escribimos por WhatsApp para confirmar el día. Los campos con * son obligatorios.</p>
+
+          <!-- Netlify Forms: the hidden form-name field is required when submitting with fetch -->
+          <form id="turno-form" name="turno" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate class="mt-8 grid gap-6 sm:grid-cols-2">
+            <input type="hidden" name="form-name" value="turno">
+            <p class="hidden">
+              <label>No completes este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+            </p>
+
+            <div>
+              <label for="name" class="font-medium">Nombre *</label>
+              <input id="name" name="name" type="text" autocomplete="name" required class="field" aria-describedby="name-error">
+              <p id="name-error" class="field-error"></p>
+            </div>
+            <div>
+              <label for="phone" class="font-medium">Teléfono *</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required class="field" aria-describedby="phone-error">
+              <p id="phone-error" class="field-error"></p>
+            </div>
+            <div>
+              <label for="vehicle" class="font-medium">Vehículo *</label>
+              <input id="vehicle" name="vehicle" type="text" required placeholder="Ej.: Fiat Cronos 2021" class="field" aria-describedby="vehicle-error">
+              <p id="vehicle-error" class="field-error"></p>
+            </div>
+            <div>
+              <label for="service" class="font-medium">Servicio *</label>
+              <select id="service" name="service" required class="field" aria-describedby="service-error">
+                <option value="">Elegí una opción</option>
+                <option>Service completo</option>
+                <option>Frenos</option>
+                <option>Suspensión y dirección</option>
+                <option>Diagnóstico con escáner</option>
+                <option>Alineación y balanceo</option>
+                <option>Aire acondicionado</option>
+                <option>No sé, necesito un diagnóstico</option>
+              </select>
+              <p id="service-error" class="field-error"></p>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="message" class="font-medium">Mensaje</label>
+              <textarea id="message" name="message" rows="4" class="field" placeholder="Contanos qué le pasa al auto o qué día te queda cómodo"></textarea>
+            </div>
+
+            <div class="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center">
+              <button type="submit" class="btn-primary disabled:cursor-wait disabled:opacity-70">Enviar pedido de turno</button>
+              <p id="form-status" role="status" class="font-medium"></p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="md:col-span-5" aria-label="Horarios y ubicación">
+          <div class="rounded-lg bg-mist p-6">
+            <h3 class="font-display text-2xl font-semibold text-petrol">Horarios</h3>
+            <dl class="mt-4 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2">
+              <dt class="font-medium">Lunes a viernes</dt><dd class="text-muted">8 a 18 h</dd>
+              <dt class="font-medium">Sábados</dt><dd class="text-muted">8 a 13 h</dd>
+              <dt class="font-medium">Domingos</dt><dd class="text-muted">Cerrado</dd>
+            </dl>
+
+            <h3 class="mt-8 font-display text-2xl font-semibold text-petrol">Dónde estamos</h3>
+            <address class="mt-2 text-muted not-italic">Av. Ejemplo 1234, Vicente López, Buenos Aires</address>
+          </div>
+          <iframe class="mt-4 aspect-[4/3] w-full rounded-lg border-0" loading="lazy" title="Mapa con la ubicación del taller"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=-58.49%2C-34.535%2C-58.46%2C-34.52&amp;layer=mapnik&amp;marker=-34.527%2C-58.475"></iframe>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="on-dark bg-petrol text-on-dark">
+    <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 text-sm md:flex-row md:items-center md:justify-between md:px-8">
+      <p><span class="font-display text-lg font-semibold text-white">Norte Motor</span><br>Proyecto de demostración: el taller, sus datos y las reseñas son ficticios.</p>
+      <p>Diseño y desarrollo: Luciano Piancatelli, <span data-year>2026</span></p>
+    </div>
+  </footer>
+</body>
+</html>
