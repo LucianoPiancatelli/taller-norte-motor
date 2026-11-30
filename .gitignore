@@ -1,3 +1,6 @@
 node_modules/
 css/
 .netlify/
+
+# Original source photo (only the optimized WebP versions are published)
+img/taller.jpg

@@ -110,8 +110,12 @@
         </div>
 
         <div class="md:col-span-6">
-          <img class="aspect-[4/3] w-full rounded-lg object-cover" src="img/hero-placeholder.svg" width="1200" height="900" fetchpriority="high"
-               alt="Mecánico revisando el tren delantero de un auto elevado en el taller">
+          <!-- srcset lets small phones download the lighter version -->
+          <img class="aspect-[4/3] w-full rounded-lg object-cover" src="img/hero-740.webp"
+               srcset="img/hero-480.webp 480w, img/hero-740.webp 740w"
+               sizes="(min-width: 768px) 50vw, 100vw"
+               width="740" height="459" fetchpriority="high"
+               alt="Mecánico ajustando piezas del motor de un auto con llaves combinadas">
         </div>
       </div>
     </section>
