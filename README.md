@@ -86,7 +86,11 @@ Medido sobre el sitio publicado el 30/11/2026, con Lighthouse 12:
 | Celular | 99 | 100 | 100 | 100 |
 | Escritorio | 91 | 100 | 100 | 100 |
 
-También probé la navegación completa con teclado, el menú móvil con `Escape` y el formulario enviado vacío, y revisé que no haya scroll horizontal a 375 px de ancho.
+Pruebas manuales:
+
+- **Teclado:** link "Saltar al contenido", foco visible en fondos claros y oscuros, menú móvil que abre con Enter y cierra con `Escape` devolviendo el foco al botón, y preguntas frecuentes que se abren con Enter.
+- **Formulario:** enviado vacío muestra los 4 errores y lleva el foco al primero. Un teléfono con letras se rechaza.
+- **Celular:** sin scroll horizontal a 375 px de ancho.
 
 ## Cómo correrlo en local
 
@@ -105,7 +109,7 @@ python -m http.server 5500
 
 y abrí http://localhost:5500. El formulario solo se envía en Netlify: en local vas a ver el mensaje de error, que es el comportamiento esperado.
 
-Para generar el CSS de producción: `npm run build`.
+Para generar el sitio de producción: `npm run build`. Arma la carpeta `dist/` solo con lo que el sitio necesita (HTML, CSS minificado, JS, imágenes y fuentes), y Netlify publica esa carpeta. Así los archivos fuente (`package.json`, `src/`, el README) nunca quedan públicos.
 
 ## Estructura
 
@@ -116,7 +120,8 @@ Para generar el CSS de producción: `npm run build`.
 ├── fonts/              # Fuentes woff2 propias
 ├── img/                # Imágenes optimizadas (WebP) y favicon
 ├── docs/               # Capturas para este README
-├── netlify.toml        # Build en Netlify
+├── scripts/            # copy-static.mjs: arma dist/ con los archivos públicos
+├── netlify.toml        # Build en Netlify (publica dist/)
 ├── robots.txt
 └── sitemap.xml
 ```
