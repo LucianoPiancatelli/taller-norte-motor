@@ -32,8 +32,13 @@ const submitButton = form.querySelector('[type="submit"]');
 // Each rule returns true when valid, or the error message to show.
 const rules = {
   name: (value) => value.trim().length >= 2 || 'Escribí tu nombre.',
-  phone: (value) =>
-    value.replace(/\D/g, '').length >= 8 || 'Escribí un teléfono con código de área, por ejemplo 11 2345 6789.',
+  phone: (value) => {
+    // Allow the usual phone separators, but not letters; 8 to 15 digits (E.164 max).
+    const allowedChars = /^[\d\s()+-]+$/.test(value.trim());
+    const digits = value.replace(/\D/g, '').length;
+    return (allowedChars && digits >= 8 && digits <= 15) ||
+      'Escribí un teléfono con código de área, solo con números. Por ejemplo: 11 2345 6789.';
+  },
   vehicle: (value) => value.trim().length >= 2 || 'Escribí la marca y el modelo del auto.',
   service: (value) => value !== '' || 'Elegí un servicio.',
 };
