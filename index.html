@@ -15,13 +15,16 @@
   <meta property="og:description" content="Presupuesto antes de empezar, garantía por escrito y turnos sin demora. Pedí tu turno por WhatsApp.">
   <meta property="og:url" content="https://taller-norte-motor.netlify.app/">
   <meta property="og:image" content="https://taller-norte-motor.netlify.app/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mecánico trabajando en el motor de un auto">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 
-  <!-- Fonts: preconnect + display=swap so text renders before the font arrives -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600&family=Inter:wght@400;500;600&display=swap">
+  <!-- Preload the two fonts visible above the fold, so the hero renders with its final type -->
+  <link rel="preload" href="fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
   <link rel="stylesheet" href="css/styles.css">
 
@@ -70,7 +73,7 @@
       </nav>
 
       <div class="flex items-center gap-2">
-        <a class="btn-primary hidden px-4 py-2 text-sm sm:inline-flex" href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20turno%20para%20mi%20auto.">Pedir turno</a>
+        <a class="btn-primary px-4 py-2 text-sm" href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20turno%20para%20mi%20auto.">Pedir turno</a>
         <button type="button" class="rounded-md p-2 md:hidden" aria-expanded="false" aria-controls="mobile-menu" data-menu-button>
           <span class="sr-only">Abrir menú</span>
           <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -158,6 +161,11 @@
             <p class="mt-2 text-muted">Carga de gas, detección de pérdidas y limpieza del circuito para que enfríe como el primer día.</p>
           </li>
         </ul>
+
+        <p class="mt-14 text-lg">
+          ¿No sabés qué tiene tu auto?
+          <a class="font-semibold text-petrol underline decoration-accent decoration-2 underline-offset-4 hover:decoration-petrol" href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20diagn%C3%B3stico%20para%20mi%20auto.">Contanos por WhatsApp y lo revisamos</a>
+        </p>
       </div>
     </section>
 
@@ -230,6 +238,11 @@
             </li>
           </ol>
         </div>
+
+        <div class="mt-14 flex flex-col items-center gap-3 text-center">
+          <a class="btn-primary text-lg" href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20turno%20para%20mi%20auto.">Empezar con el paso 1: pedir turno</a>
+          <p class="text-sm text-on-dark">Te respondemos en el día, de lunes a sábados.</p>
+        </div>
       </div>
     </section>
 
@@ -241,19 +254,19 @@
 
         <ul class="mt-12 grid gap-10 md:grid-cols-3">
           <li>
-            <figure>
+            <figure class="h-full border-l-4 border-accent pl-6">
               <blockquote class="text-lg leading-relaxed">“Me pasaron el presupuesto por WhatsApp con fotos de las pastillas gastadas. Pagué lo que me dijeron, ni un peso más.”</blockquote>
               <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-ink">Mariana G.</span>, Peugeot 208</figcaption>
             </figure>
           </li>
           <li>
-            <figure>
+            <figure class="h-full border-l-4 border-accent pl-6">
               <blockquote class="text-lg leading-relaxed">“El auto tiraba para la derecha desde hacía meses. Alineación, un buje y listo en una mañana.”</blockquote>
               <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-ink">Diego R.</span>, Volkswagen Gol Trend</figcaption>
             </figure>
           </li>
           <li>
-            <figure>
+            <figure class="h-full border-l-4 border-accent pl-6">
               <blockquote class="text-lg leading-relaxed">“Lo llevo para el service desde hace dos años. Me avisan cuando está listo y siempre me explican qué hicieron.”</blockquote>
               <figcaption class="mt-4 text-sm text-muted"><span class="font-semibold text-ink">Laura P.</span>, Toyota Etios</figcaption>
             </figure>
@@ -375,9 +388,28 @@
 
   <!-- 8. Footer -->
   <footer class="on-dark bg-petrol text-on-dark">
-    <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 text-sm md:flex-row md:items-center md:justify-between md:px-8">
-      <p><span class="font-display text-lg font-semibold text-white">Norte Motor</span><br>Proyecto de demostración: el taller, sus datos y las reseñas son ficticios.</p>
-      <p>Diseño y desarrollo: Luciano Piancatelli, <span data-year>2026</span></p>
+    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 text-sm sm:grid-cols-2 md:grid-cols-3 md:px-8">
+      <div>
+        <p class="font-display text-2xl font-semibold text-white">Norte Motor</p>
+        <p class="mt-2">Mecánica general en Vicente López.</p>
+      </div>
+      <div>
+        <h2 class="font-semibold text-white">Contacto</h2>
+        <ul class="mt-2 space-y-1">
+          <li><a class="underline underline-offset-4 hover:text-white" href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20pedir%20un%20turno%20para%20mi%20auto.">WhatsApp: 11 0000-0000</a></li>
+          <li><address class="not-italic">Av. Ejemplo 1234, Vicente López</address></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="font-semibold text-white">Horarios</h2>
+        <p class="mt-2">Lunes a viernes de 8 a 18 h<br>Sábados de 8 a 13 h</p>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-sm sm:flex-row sm:justify-between md:px-8">
+        <p>Proyecto de demostración: el taller, sus datos y las reseñas son ficticios.</p>
+        <p>Diseño y desarrollo: Luciano Piancatelli, <span data-year>2026</span></p>
+      </div>
     </div>
   </footer>
 </body>
