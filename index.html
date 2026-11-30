@@ -223,11 +223,12 @@
             </li>
             <li class="relative grid grid-cols-[3rem_1fr] gap-4 py-6">
               <span aria-hidden="true" class="font-display text-4xl font-semibold text-petrol">3</span>
-              <div class="pr-24 sm:pr-32">
+              <div class="sm:pr-32">
                 <h3 class="font-display text-2xl font-semibold text-petrol">Presupuesto aprobado</h3>
                 <p class="mt-1 text-muted">Te mandamos el precio cerrado. Recién cuando lo aprobás, empezamos.</p>
               </div>
-              <span class="stamp absolute top-1/2 right-0 -translate-y-1/2" aria-hidden="true">Aprobado</span>
+              <!-- Mobile: stamp sits below the text. From sm up there is room for it on the right. -->
+              <span class="stamp col-start-2 justify-self-start sm:absolute sm:top-1/2 sm:right-0 sm:-translate-y-1/2" aria-hidden="true">Aprobado</span>
             </li>
             <li class="grid grid-cols-[3rem_1fr] gap-4 py-6">
               <span aria-hidden="true" class="font-display text-4xl font-semibold text-petrol">4</span>
